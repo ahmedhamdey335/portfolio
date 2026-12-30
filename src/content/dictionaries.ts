@@ -183,7 +183,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     meta: {
       title: "Ahmed Hamdey — Digital Growth & E-Commerce Partner",
       description:
-        "I help growing businesses turn manual WhatsApp & spreadsheet chaos into high-converting online stores, streamlined operations dashboards, and measurable digital growth.",
+        "Business Administration graduate & full-stack systems partner helping online brands plug revenue leaks, cut COD returns, automate operations, and scale without manual chaos.",
     },
     a11y: {
       skipToContent: "Skip to main content",
@@ -203,156 +203,156 @@ export const dictionaries: Record<Locale, Dictionary> = {
     hero: {
       eyebrow: "Digital Growth & E-Commerce Partner",
       headline: "Turn your growing business into a system that ",
-      headlineAccent: "sells & runs smoothly.",
+      headlineAccent: "protects margins & scales smoothly.",
       subheadline:
-        "I partner directly with business owners to replace scattered DMs, manual pricing, and messy spreadsheets with tailored online stores, local payment flows, and crystal-clear operations dashboards.",
+        "Combining a Business Administration background with full-stack execution, I help online brands and growing businesses recover lost sales, reduce costly order returns, and replace manual chaos with connected, reliable systems.",
       primaryCta: "Get a Free Business Audit",
       secondaryCta: "See Real Case Studies",
-      cardRoleLabel: "Independent Business Partner",
-      cardHeading: "Built for real commercial growth — not tech jargon.",
+      cardRoleLabel: "Business Admin Graduate · Systems Partner",
+      cardHeading: "Built for real ROI, margins, and smooth daily operations.",
       cardSummary:
-        "One dedicated partner from business audit to launch, combining product craftsmanship, local Egypt & MENA payment fluency, and modern AI-accelerated execution.",
+        "One dedicated partner from diagnosis to launch — uniting commercial fundamentals (unit economics, conversion, cashflow) with fast, AI-accelerated engineering.",
       highlights: [
         {
-          label: "Local Payment Fluency",
-          value: "InstaPay · Vodafone Cash · Paymob",
+          label: "Business + Engineering Mindset",
+          value: "B.Sc. Business Admin — ROI & Margins First",
         },
         {
-          label: "Core Focus",
-          value: "Online Stores, Dashboards & Growth",
+          label: "Revenue Protection",
+          value: "Recover Lost Carts & Cut Costly COD Returns",
         },
         {
-          label: "Languages",
-          value: "English & Arabic (Full RTL)",
+          label: "Connected Operations",
+          value: "Store ↔ Shipping ↔ WhatsApp ↔ Live Dashboard",
         },
         {
-          label: "Engagement",
-          value: "Direct 1-on-1 Partner — Zero Agency Layers",
+          label: "Fast Fixed-Scope Delivery",
+          value: "Focused Sprints in Days, Full Systems in Weeks",
         },
       ],
       trustStrip: [
-        "Plain business language",
-        "100% system ownership",
-        "Weekly live previews",
-        "Built for Egypt & MENA commerce",
+        "Commercial ROI-first thinking",
+        "100% system & data ownership",
+        "Fixed-scope delivery with weekly previews",
+        "Direct 1-on-1 partner — zero agency layers",
       ],
     },
     beforeAfter: {
       eyebrow: "The Business Shift",
-      heading: "What changes when you replace manual chaos with a real system",
+      heading: "What changes when you plug operational leaks with a real system",
       subheading:
-        "Most profitable brands hit a ceiling when every order still lives in WhatsApp chats, voice notes, and spreadsheets. Compare the difference.",
-      beforeTab: "Before: Manual Chaos",
-      afterTab: "After: Growth System",
-      beforeBadge: "Where sales leak",
+        "Profitable brands rarely stall because of a bad product — they stall when manual follow-up, unconfirmed orders, and disconnected tools silently drain margins.",
+      beforeTab: "Before: Revenue Leaks",
+      afterTab: "After: Connected System",
+      beforeBadge: "Where margins leak",
       afterBadge: "Built to scale",
       beforeItems: [
         {
-          title: "Repetitive DM back-and-forth",
+          title: "Manual quoting & slow responses",
           detail:
-            "Spending hours manually quoting custom prices and answering the same sizing or availability questions every evening.",
+            "Losing ready-to-buy customers who wait hours in DMs for custom prices, stock checks, or order confirmations.",
         },
         {
-          title: "Unverified transfer screenshots",
+          title: "High COD returns & abandoned carts",
           detail:
-            "Digging through WhatsApp chats to match InstaPay or Vodafone Cash receipts to the right customer order.",
+            "Paying for ads and shipping on unconfirmed Cash-on-Delivery orders while warm shoppers drop off at checkout without follow-up.",
         },
         {
-          title: "Lost orders & workshop bottlenecks",
+          title: "Disconnected tools & fulfillment mistakes",
           detail:
-            "Forgetting special customer notes, losing track of which items are in production, and missing delivery promises.",
+            "Copying orders between chats, spreadsheets, and couriers — causing missed customization notes, overselling, and late deliveries.",
         },
         {
-          title: "Guessing your numbers",
+          title: "Flying blind on margins & ad ROI",
           detail:
-            "Not knowing which products drive profit, where customers drop off, or which ads actually bring paying buyers.",
+            "Running campaigns without accurate conversion tracking or clear visibility into which products and channels actually drive profit.",
         },
       ],
       afterItems: [
         {
-          title: "Self-serve ordering & instant quotes",
+          title: "Self-serve buying & instant quoting",
           detail:
-            "Customers pick options, personalize their piece, and see accurate, server-verified pricing 24/7 without waiting for a reply.",
+            "Customers configure options, see accurate server-verified pricing, and complete orders 24/7 without waiting on your team.",
         },
         {
-          title: "Structured payment verification",
+          title: "Automated confirmations & cart recovery",
           detail:
-            "Receipts, reference numbers, and online gateway checkouts land directly on the order record for 1-click staff confirmation.",
+            "Smart order-confirmation and abandoned-cart workflows cut avoidable returns and turn existing ad traffic into delivered revenue.",
         },
         {
-          title: "One calm operations dashboard",
+          title: "One calm, connected operations hub",
           detail:
-            "Every order moves cleanly from confirmed → production → quality check → delivery with zero lost notes.",
+            "Orders, inventory, shipping handoffs, and quality checks stay synchronized in one dashboard with zero lost details.",
         },
         {
-          title: "Clear visibility & conversion tracking",
+          title: "Clear visibility into profit & funnels",
           detail:
-            "Track funnels, revenue, top products, and marketing pixels so every growth decision is backed by real data.",
+            "Clean tracking pixels, conversion analytics, and executive KPI reports so every growth decision is backed by real numbers.",
         },
       ],
     },
     services: {
       eyebrow: "How I Help Businesses Grow",
-      heading: "Four focused ways we can upgrade your revenue and operations",
+      heading: "Four commercial ways we upgrade your revenue and operations",
       subheading:
-        "Every engagement starts with your business bottleneck first — then we build the leanest, highest-impact solution to solve it.",
+        "Every engagement starts by diagnosing your biggest margin or time bottleneck — then delivering the cleanest, highest-ROI upgrade.",
       bestForLabel: "Best for",
       pillars: [
         {
           id: "ecommerce",
           eyebrow: "01 · Revenue Engine",
-          title: "Custom Online Stores & E-Commerce",
+          title: "Custom Online Stores & Conversion Upgrades",
           summary:
-            "Move beyond Instagram DMs with a tailored store designed around how your products are actually bought, priced, and delivered.",
+            "Launch a tailored storefront or upgrade a leaky checkout so your paid ads and social traffic convert into completed, profitable orders.",
           outcomes: [
-            "Custom product builders, variants, and automatic price calculation",
-            "Seamless Egypt & MENA payments: InstaPay, Vodafone Cash, Paymob & COD",
-            "Fast mobile-first checkout built to convert social media traffic",
+            "Custom product configurators, automated quoting, and frictionless mobile checkout",
+            "End-to-end checkout reliability with server-verified pricing, deposits & clean refunds",
+            "Complete commerce foundation built for how your customers actually buy",
           ],
-          bestFor: "Product brands, made-to-order shops, retail & D2C businesses",
-          ctaLabel: "Discuss an Online Store",
+          bestFor: "D2C brands, made-to-order shops, retail & growing e-commerce stores",
+          ctaLabel: "Upgrade My Store & Checkout",
         },
         {
           id: "operations",
-          eyebrow: "02 · Time & Control",
-          title: "Business Operations & Admin Dashboards",
+          eyebrow: "02 · Connected Operations",
+          title: "Operations Dashboards & Workflow Automation",
           summary:
-            "Replace fragile Excel sheets and scattered messages with a private control panel built around your team's real daily workflow.",
+            "Connect your store, shipping providers, inventory, and WhatsApp order workflows into one organized system that saves hours every week.",
           outcomes: [
-            "Order queues, payment verification, stock alerts & role permissions",
-            "Customer proof approvals, quality-control checklists & printable sheets",
-            "Executive KPI, funnel, and sales reports in one glance",
+            "Automated COD order confirmations, status updates & abandoned-cart recovery",
+            "Store ↔ shipping APIs (Bosta, Aramex, etc.) ↔ CRM/Sheets synchronization",
+            "Private admin dashboards for queues, staff permissions, QC & executive KPIs",
           ],
-          bestFor: "Growing teams losing hours every week to manual tracking",
-          ctaLabel: "Streamline My Operations",
+          bestFor: "Growing brands losing margins to manual tracking, returns, or fulfillment errors",
+          ctaLabel: "Automate My Operations",
         },
         {
           id: "websites",
-          eyebrow: "03 · Trust & Leads",
-          title: "High-Converting Websites & Landing Pages",
+          eyebrow: "03 · Production Rescue & Web Presence",
+          title: "Store Rescue, Performance & High-Converting Sites",
           summary:
-            "Give your business an authoritative online presence that earns instant trust and turns visitors into booked calls or WhatsApp leads.",
+            "Fix slow, buggy, or half-finished stores and AI prototypes — or build a fast, authoritative brand site engineered to capture serious leads.",
           outcomes: [
-            "Clear commercial positioning in English, Arabic (RTL), or both",
-            "Fast, polished mobile experience that feels like a market leader",
-            "Guided WhatsApp & booking flows designed to qualify serious leads",
+            "Auditing, securing, and hardening fragile stores or unfinished prototypes for real traffic",
+            "Mobile speed and UX overhauls that stop paid visitors from bouncing",
+            "Credible, conversion-focused websites and landing pages built for lead generation",
           ],
-          bestFor: "Service businesses, clinics, agencies, B2B & local brands",
-          ctaLabel: "Upgrade My Website",
+          bestFor: "Founders with broken/slow sites, agencies, service businesses & clinics",
+          ctaLabel: "Fix or Upgrade My Site",
         },
         {
           id: "growth",
-          eyebrow: "04 · Scale & Efficiency",
-          title: "Digital Growth, Automation & Analytics",
+          eyebrow: "04 · Commercial Growth",
+          title: "Business Audits, Analytics & Growth Retainers",
           summary:
-            "Audit where your business is leaking time or sales, automate repetitive tasks with modern AI & workflows, and measure every campaign.",
+            "Combine Business Administration fundamentals with technical analytics to uncover where your funnel leaks money and keep improving every month.",
           outcomes: [
-            "End-to-end digital workflow audit & practical roadmap",
-            "SEO foundations, Meta/Google tracking pixels & conversion tuning",
-            "Smart AI-powered automations that help a lean team punch above its weight",
+            "Value-first store & workflow audit highlighting the top revenue leaks to fix first",
+            "Accurate Meta Pixel, GA4, conversion tracking & technical SEO foundations",
+            "Ongoing monthly optimization, monitoring & priority automation upgrades",
           ],
-          bestFor: "Owners ready to scale marketing and eliminate repetitive bottlenecks",
-          ctaLabel: "Plan a Growth Audit",
+          bestFor: "Store owners & marketing agencies scaling ad spend who need a reliable tech partner",
+          ctaLabel: "Request a Growth Audit",
         },
       ],
     },
@@ -360,68 +360,68 @@ export const dictionaries: Record<Locale, Dictionary> = {
       eyebrow: "Real Systems Built",
       heading: "Proof in practice, not promises",
       subheading:
-        "No fabricated client numbers or generic templates — explore real production-grade business systems built from the ground up.",
+        "No fabricated revenue claims or fake reviews — explore real production-grade systems engineered to run actual business operations.",
       liveDemoLabel: "Explore Live Storefront",
       sourceCodeLabel: "View Repository",
       underTheHoodLabel: "Under the hood (for technical reviewers)",
       giftopia: {
-        badge: "Flagship Case Study · Made-to-Order Commerce & Workshop Ops",
+        badge: "Real Client System · Made-to-Order Commerce & Workshop Ops",
         title: "Giftopia — Custom Keepsake Studio & Workshop Platform",
         subtitle:
-          "A complete made-to-order resin gift brand system combining a self-serve customer Design Studio with a full internal staff workshop panel.",
+          "A real-client made-to-order resin brand platform combining a self-serve Customer Design Studio with a complete internal workshop management system.",
         challengeLabel: "The business problem",
         challenge:
-          "Custom handmade brands normally drown in WhatsApp messages — manually explaining options, checking incompatible choices, quoting prices by hand, verifying InstaPay transfers, sending design proofs, and tracking workshop progress in notebooks.",
+          "Custom handmade brands lose hours every day to manual quoting, incompatible customer requests, scattered transfer confirmations, proof revisions in chat, and paper-based workshop tracking that causes costly mistakes.",
         outcomeLabel: "The system delivered",
         outcome:
-          "An end-to-end storefront and operations hub where customers build and price their own piece online, upload payment proof or pay by gateway, approve their personalization preview, and track delivery — while staff run the entire workshop from one dashboard.",
+          "One unified commerce and operations platform: customers customize pieces and get instant server-verified quotes, complete checkout smoothly, approve personalization proofs before crafting, and track delivery — while staff run production, quality control, and KPI reporting from one dashboard.",
         customerTab: "Customer Buying Journey",
         staffTab: "Workshop Staff Dashboard",
         customerFlow: [
           {
             title: "6-Step Custom Design Studio",
             detail:
-              "Customers choose base item, mold, mood, colors, inserts, and custom text — with automatic compatibility rules so impossible combinations never reach checkout.",
+              "Customers choose base item, mold, mood, colors, inserts, and custom text — with built-in compatibility rules so invalid combinations never reach checkout.",
           },
           {
             title: "Instant Server-Verified Quotes",
             detail:
-              "Accurate EGP pricing is calculated automatically on the server with time-limited quotes and saved resumable drafts.",
+              "Accurate pricing is calculated automatically on the server with time-limited quotes and saved resumable drafts — eliminating manual pricing errors.",
           },
           {
-            title: "Local & Online Payment Flows",
+            title: "Frictionless Checkout & Payment Verification",
             detail:
-              "Built for real Egyptian buyers: manual InstaPay & Vodafone Cash transfer receipt uploads alongside signed Paymob online gateway support.",
+              "Supports the complete buyer flow from online gateway checkout to verified manual transfer receipts, tied directly to the order record.",
           },
           {
-            title: "Pre-Production Proof Approval & Tracking",
+            title: "Pre-Production Proof Approval & Claims",
             detail:
-              "Customers review and approve (or request changes on) their personalization preview before crafting starts, plus submit evidence-backed refund claims if eligible.",
+              "Customers approve (or request edits on) their personalization preview before production starts, reducing costly remakes and disputes.",
           },
         ],
         staffFlow: [
           {
-            title: "1-Click Payment Verification Queue",
+            title: "Structured Payment & Order Release Desk",
             detail:
-              "Staff inspect uploaded InstaPay / Vodafone Cash receipts and reference numbers directly inside /admin/payments before releasing orders to production.",
+              "Staff verify transfer references and payment status in one click before orders enter the active workshop queue.",
           },
           {
-            title: "Workshop Queue & Printable Production Sheets",
+            title: "Production Queue, Capacity & QC Checklists",
             detail:
-              "Schedule orders around capacity, manage blackout calendar dates, follow step-by-step checklists, and upload quality-control photos before shipping.",
+              "Manage daily capacity with blackout dates, print workshop sheets, follow step-by-step checklists, and attach quality-control photos before shipping.",
           },
           {
-            title: "Proof Revision & Refund Resolution Desk",
+            title: "Proof Revision & Refund Resolution",
             detail:
-              "Upload revised personalization proofs and review customer refund claims with attached photos from one structured workflow.",
+              "Upload revised customer proofs and review evidence-backed refund claims inside a single auditable workflow.",
           },
           {
-            title: "Live Catalog Control & Executive Reports",
+            title: "Live Catalog Control & Executive KPIs",
             detail:
-              "Toggle material stock availability instantly and monitor admin-only KPI, funnel, and variance reports.",
+              "Toggle material availability in real time and monitor admin-only KPI, funnel, and variance reports to protect margins.",
           },
         ],
-        galleryCaption: "Actual catalog visuals from the Giftopia storefront",
+        galleryCaption: "Actual catalog visuals from the live Giftopia client storefront",
         galleryAlts: [
           "Giftopia handmade resin necklace keepsake",
           "Giftopia custom pearl resin tray",
@@ -429,12 +429,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
           "Giftopia black and gold personalized keychain",
         ],
         techSummary:
-          "Built as a production-ready dual-app architecture: Next.js 16 (App Router, React 19, TypeScript, Tailwind CSS v4) storefront & /admin panel paired with a Laravel 11 JSON API, Sanctum role-based auth, MySQL 8, queue worker & scheduler, automated PHPUnit + Vitest suites, and a single-VPS Docker Compose + Caddy HTTPS deployment stack.",
+          "Production dual-app architecture: Next.js 16 (App Router, React 19, TypeScript, Tailwind CSS v4) storefront & /admin panel backed by a Laravel 11 JSON API, Sanctum role auth, MySQL 8, queue worker & scheduler, signed payment webhooks, automated PHPUnit + Vitest suites, and Docker Compose + Caddy HTTPS VPS deployment.",
         techTags: [
-          "Next.js 16",
-          "Laravel 11",
+          "Real Client System",
+          "Next.js 16 + Laravel 11",
           "MySQL 8",
-          "InstaPay & Paymob",
+          "Signed Webhooks",
           "Docker + Caddy TLS",
           "Automated Tests",
         ],
@@ -443,13 +443,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
         badge: "Case Study · Multi-Role Retail & Seller Platform",
         title: "Multi-Role E-Commerce Platform",
         subtitle:
-          "A structured online commerce system separating Customer shopping, Seller product management, and Admin oversight with strict stock and permission controls.",
+          "A structured commerce system separating Customer shopping, Seller inventory management, and Admin oversight with strict stock and permission protection.",
         challengeLabel: "The business problem",
         challenge:
-          "When retail businesses grow beyond one person or onboard multiple sellers, sharing one flat admin login leads to accidental edits, oversold stock, and confusing order fulfillment.",
+          "When retail stores expand their team or onboard multiple sellers, sharing one flat admin account leads to accidental catalog edits, oversold stock, and chaotic fulfillment.",
         outcomeLabel: "The system delivered",
         outcome:
-          "A clean three-role commerce engine with stock-checked carts, verified shipping addresses, seller-isolated product catalogs, and centralized admin order governance — ready for both web storefronts and mobile app APIs.",
+          "A clean three-role commerce engine with stock-validated checkout, saved shipping addresses, seller-isolated catalogs, and centralized admin order governance — ready for both web storefronts and mobile app APIs.",
         rolesHeading: "How each business role operates cleanly",
         roles: [
           {
@@ -457,7 +457,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             summary: "Smooth, reliable path from discovery to repeat orders.",
             points: [
               "Search, filter, and browse categorized catalogs",
-              "Real-time stock-checked cart and automatic stock deduction at checkout",
+              "Real-time stock-checked cart with automatic stock deduction at checkout",
               "Saved shipping address book & personal order history",
             ],
           },
@@ -494,103 +494,103 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     process: {
       eyebrow: "Transparent Partnership",
-      heading: "A calm, structured process designed for busy owners",
+      heading: "A calm, structured process built for busy owners",
       subheading:
-        "You never have to manage developers or guess what is happening. We move in clear weekly milestones.",
+        "No managing developers or guessing what's happening — start with a free diagnosis and move in clear fixed-scope milestones.",
       steps: [
         {
           number: "01",
-          title: "Free 15-Min Business Audit",
+          title: "Free Value-First Audit",
           description:
-            "We look at how your business currently gets leads, takes orders, and tracks work — and identify the single highest-ROI upgrade.",
+            "Share your store or workflow and get a crisp breakdown of the #1 leak costing you orders or hours — before spending anything.",
         },
         {
           number: "02",
-          title: "Clear Blueprint & Fixed Scope",
+          title: "Clear 1-Page Scope",
           description:
-            "You receive a plain-language plan covering exact features, timeline, and investment before a single line of work begins.",
+            "You receive a plain-language plan with exact deliverables, timeline, and fixed investment before work begins.",
         },
         {
           number: "03",
-          title: "Build With Weekly Previews",
+          title: "Fast Fixed-Scope Build",
           description:
-            "Using modern engineering and AI-accelerated workflows, you review working live previews every week and give feedback early.",
+            "Whether a 2–4 day quick-win sprint or a 1–3 week full system, you review working live previews continuously with zero surprises.",
         },
         {
           number: "04",
           title: "Launch, Handover & Growth",
           description:
-            "We launch smoothly, train you or your staff to run the dashboard confidently, and stay available for ongoing growth improvements.",
+            "We launch cleanly, train your team with clear handover guides, and stay available for ongoing conversion and automation upgrades.",
         },
       ],
       guaranteesHeading: "What you can always count on",
       guarantees: [
         {
-          title: "Zero confusing tech jargon",
+          title: "Business-Admin ROI mindset",
           description:
-            "Every decision is explained in terms of customer experience, time saved, and business impact.",
+            "Every recommendation is weighed against margins, conversion impact, and time saved — never unnecessary complexity.",
         },
         {
-          title: "Built for local realities",
+          title: "Zero confusing tech jargon",
           description:
-            "First-class support for Arabic RTL, mobile buyers, InstaPay, Vodafone Cash, Paymob, and WhatsApp workflows.",
+            "Clear communication focused on customer experience, revenue protection, and measurable operational results.",
         },
         {
           title: "You own 100% of your system",
           description:
-            "Your domain, data, customer list, and source code belong completely to your business — no lock-in traps.",
+            "Your domain, customer data, and source code belong completely to your business — no lock-in traps.",
         },
         {
-          title: "Direct solo-partner accountability",
+          title: "Direct 1-on-1 accountability",
           description:
-            "You speak directly with the person designing and building your system — fast answers, consistent quality.",
+            "You work directly with the person diagnosing and engineering your system — fast answers and consistent quality.",
         },
       ],
     },
     about: {
       eyebrow: "Who You're Working With",
-      heading: "I don't just deliver code — I build systems that help your business grow.",
+      heading: "Business Administration thinking paired with production-grade execution.",
       paragraphs: [
-        "I'm Ahmed Hamdey, an independent digital growth and e-commerce partner based in Egypt. I started in software engineering, which means I build reliable, production-ready systems — not fragile templates that break the moment your orders pick up.",
-        "But business owners don't care about code for its own sake. You care about converting more visitors into buyers, stopping order mistakes, verifying payments effortlessly, and getting hours of your week back.",
-        "By combining strong product architecture with modern AI-assisted execution, I help small and growing businesses launch complete storefronts, dashboards, and growth workflows faster and more affordably than hiring a bloated agency.",
+        "I'm Ahmed Hamdey — a Faculty of Commerce (Business Administration) graduate and independent e-commerce systems partner based in Egypt. Most developers don't think about margins, COD return costs, or cashflow, and most business consultants can't build reliable software.",
+        "I bridge both sides. That means before writing code, I look at where your business is actually losing money or wasting hours — whether it's a leaky mobile checkout, unconfirmed orders, disconnected shipping, or manual quoting.",
+        "By combining strong system architecture with disciplined, AI-accelerated execution, I help brands and marketing agencies fix bottlenecks in days and launch complete systems in weeks — without agency bloat.",
       ],
-      principlesTitle: "Why clients prefer a single growth-focused partner",
+      principlesTitle: "Why clients choose a business-minded technical partner",
       principles: [
-        "Strategy, UX, store build, payments, and operations under one roof",
-        "Fast iteration powered by disciplined engineering + modern AI tools",
-        "Honest advice — if a simpler solution saves you money, I'll tell you",
+        "Grounded in real unit economics, conversion funnels, and SME operations",
+        "Problem-first and tool-fluid — I build what fits your business, not a rigid template",
+        "Honest advice — if a 3-day fix solves your bottleneck, I won't sell you a 3-month rebuild",
       ],
     },
     contact: {
       eyebrow: "Start With Clarity",
       heading: "Request your Free Business Audit",
       subheading:
-        "Tell me briefly about your business and biggest bottleneck. This builds a clean summary you can send straight to me — zero pressure, zero sales pitch.",
+        "Tell me briefly about your store or biggest bottleneck. I'll review it and share a concise breakdown of the highest-impact fix — zero pressure, zero sales pitch.",
       formTitle: "Guided Business Inquiry",
       formSubtitle:
-        "Takes 30 seconds — generates a structured message ready for WhatsApp or Email.",
+        "Takes 30 seconds — generates a structured summary ready to send directly.",
       businessTypeLabel: "1. What kind of business do you run?",
       businessTypes: [
-        "Online Brand / E-Commerce",
-        "Service Business / Clinic",
-        "Local Shop / Food / Retail",
+        "Online Brand / E-Commerce Store",
+        "Marketing / Media-Buying Agency",
+        "Service Business / Clinic / Local Shop",
         "Growing Company / Other",
       ],
       goalLabel: "2. What is your #1 priority right now?",
       goals: {
-        ecommerce: "Launch or upgrade an online store with local payments",
-        operations: "Replace WhatsApp/Excel tracking with an operations dashboard",
-        websites: "Build a high-converting website or landing page",
-        growth: "Audit my workflow, SEO, tracking & digital growth",
+        ecommerce: "Launch a custom store or fix checkout & conversion leaks",
+        operations: "Cut COD returns, automate WhatsApp/shipping & organize ops",
+        websites: "Rescue a slow/broken store or build a high-converting site",
+        growth: "Audit my funnel, tracking pixels & business workflow",
       },
       nameLabel: "Your Name",
       namePlaceholder: "e.g., Karim Mahmoud",
       businessNameLabel: "Business / Brand Name",
       businessNamePlaceholder: "e.g., Cairo Craft Studio",
-      notesLabel: "Short notes or link to your Instagram / current site (optional)",
+      notesLabel: "Store link, Instagram handle, or short note (optional)",
       notesPlaceholder:
-        "Tell me a bit about how you currently handle orders or leads...",
+        "Share your store URL or what is currently slowing down orders and operations...",
       previewLabel: "Your ready-to-send message preview",
       sendWhatsapp: "Send via WhatsApp",
       sendEmail: "Send via Email",
@@ -600,7 +600,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "Tip: WhatsApp direct link activates automatically once your number is added in src/config/site-config.ts. Email and Copy Message work right now.",
       directTitle: "Prefer to reach out directly?",
       directSubtitle:
-        "Reach out via whichever channel is easiest for you — in English or Arabic.",
+        "Message or call via whichever channel is easiest for you — quick async reviews available anytime.",
       emailCardLabel: "Direct Email",
       whatsappCardLabel: "WhatsApp",
       phoneCardLabel: "Phone Call",
@@ -611,7 +611,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
       nameRequiredHint: "Add your name above for a personalized greeting (optional).",
     },
     footer: {
-      tagline: "Helping growing businesses turn manual chaos into calm, scalable digital systems.",
+      tagline:
+        "Helping growing businesses plug revenue leaks and turn manual chaos into calm, scalable systems.",
       rights: "All rights reserved.",
     },
   },
@@ -620,7 +621,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     meta: {
       title: "أحمد حمدي — شريك النمو الرقمي وتطوير أنظمة الأعمال",
       description:
-        "أساعد أصحاب الأعمال والمتاجر على تحويل فوضى رسائل واتساب وملفات الإكسل إلى متاجر إلكترونية احترافية، ولوحات تحكم منظمة، ونمو رقمي حقيقي.",
+        "خريج كلية التجارة (إدارة أعمال) وشريك بناء أنظمة التجارة الإلكترونية والأتمتة — أساعد المتاجر والمشاريع على سد تسرب المبيعات، تقليل مرتجعات الدفع عند الاستلام، وتنظيم التشغيل.",
     },
     a11y: {
       skipToContent: "انتقل إلى المحتوى الرئيسي",
@@ -640,156 +641,156 @@ export const dictionaries: Record<Locale, Dictionary> = {
     hero: {
       eyebrow: "شريك النمو الرقمي وتطوير أنظمة الأعمال",
       headline: "حوّل مشروعك المتنامي إلى نظام رقمي ",
-      headlineAccent: "يبيع وينظّم عملك بسلاسة.",
+      headlineAccent: "يحمي أرباحك ويسهّل التوسع.",
       subheadline:
-        "أعمل معك مباشرة كشريك تقني وتجاري لاستبدال تشتّت رسائل إنستجرام وواتساب وملفات الإكسل بمتجر إلكتروني مخصص، ووسائل دفع محلية، ولوحة تحكم واضحة تمنحك السيطرة الكاملة على مبيعاتك.",
+        "بمزيج من خلفية إدارة الأعمال والتنفيذ التقني المتكامل، أساعد أصحاب المتاجر والمشاريع على استعادة المبيعات الضائعة، تقليل مرتجعات الطلبات، واستبدال الفوضى اليدوية بأنظمة مترابطة وموثوقة.",
       primaryCta: "اطلب مراجعة مجانية لعملك",
       secondaryCta: "استعرض نماذج الأعمال",
-      cardRoleLabel: "شريك مستقل لنمو الأعمال",
-      cardHeading: "حلول مصممة لزيادة مبيعاتك — بدون تعقيد تقني.",
+      cardRoleLabel: "خريج إدارة أعمال · شريك بناء الأنظمة",
+      cardHeading: "حلول تُبنى على العائد والهامش الربحي وسلاسة التشغيل اليومي.",
       cardSummary:
-        "شريك واحد معك من تحليل احتياجات مشروعك حتى الإطلاق، يجمع بين بناء الأنظمة المتقنة، وفهم واقع الدفع المحلي في مصر والمنطقة، وسرعة التنفيذ المدعومة بالذكاء الاصطناعي.",
+        "شريك واحد معك من تشخيص المشكلة حتى الإطلاق — يجمع بين الفهم التجاري (الهوامش، التحويل، التدفق النقدي) وسرعة التنفيذ الهندسي المدعوم بالذكاء الاصطناعي.",
       highlights: [
         {
-          label: "دعم كامل للدفع المحلي",
-          value: "إنستا باي · فودافون كاش · باي موب",
+          label: "عقلية تجارية + تنفيذ تقني",
+          value: "بكالوريوس إدارة أعمال — العائد والهامش أولاً",
         },
         {
-          label: "مجال التركيز",
-          value: "متاجر مخصصة، لوحات تحكم، ونمو رقمي",
+          label: "حماية وزيادة المبيعات",
+          value: "استعادة السلات المتروكة وتقليل مرتجعات COD",
         },
         {
-          label: "اللغات",
-          value: "العربية (RTL كامل) والإنجليزية",
+          label: "تشغيل مترابط بدون فوضى",
+          value: "المتجر ↔ الشحن ↔ واتساب ↔ لوحة تحكم واحدة",
         },
         {
-          label: "أسلوب العمل",
-          value: "تواصل مباشر ١ إلى ١ بدون وسطاء",
+          label: "تسليم سريع بنطاق واضح",
+          value: "حلول سريعة خلال أيام وأنظمة كاملة في أسابيع",
         },
       ],
       trustStrip: [
-        "لغة أعمال واضحة بدون تعقيد",
+        "تفكير تجاري يركز على العائد والربحية",
         "ملكية كاملة ١٠٠٪ لنظامك وبياناتك",
-        "معاينات أسبوعية حيّة للتقدم",
-        "مصمم لواقع السوق المصري والخليجي",
+        "تنفيذ بنطاق ثابت ومعاينات حيّة مستمرة",
+        "تواصل مباشر ١ إلى ١ بدون وسطاء",
       ],
     },
     beforeAfter: {
-      eyebrow: "الفرق الحقيقي في عملك",
-      heading: "ماذا يتغيّر عندما تنتقل من الإدارة اليدوية إلى نظام متكامل؟",
+      eyebrow: "الفرق الحقيقي في أرباحك",
+      heading: "ماذا يتغيّر عندما تسدّ تسرب التشغيل والمبيعات بنظام متكامل؟",
       subheading:
-        "معظم المشاريع الناجحة تصل إلى سقف للنمو عندما يظل كل طلب معتمداً على الرد اليدوي والرسائل المتناثرة. لاحظ الفارق اليومي.",
-      beforeTab: "قبل: فوضى العمل اليدوي",
-      afterTab: "بعد: نظام جاهز للنمو",
-      beforeBadge: "حيث تضيع المبيعات",
+        "معظم المشاريع القوية لا تتوقف بسبب ضعف المنتج — بل لأن المتابعة اليدوية، والمرتجعات، وتشتّت الأدوات تستنزف الأرباح بصمت كل يوم.",
+      beforeTab: "قبل: تسرب المبيعات والوقت",
+      afterTab: "بعد: نظام مترابط للنمو",
+      beforeBadge: "حيث تتسرب الأرباح",
       afterBadge: "مصمم للتوسع",
       beforeItems: [
         {
-          title: "ساعات ضائعة في تكرار نفس الردود",
+          title: "تسعير يدوي وردود متأخرة",
           detail:
-            "حساب الأسعار يدوياً لكل عميل على الخاص وتكرار نفس التفاصيل حول الخيارات والمقاسات كل يوم.",
+            "خسارة عملاء جاهزين للشراء بسبب الانتظار الطويل على الخاص لمعرفة السعر أو التوفر أو تأكيد الطلب.",
         },
         {
-          title: "ملاحقة إيصالات التحويل في المحادثات",
+          title: "مرتجعات COD مكلفة وسلات متروكة",
           detail:
-            "البحث وسط عشرات الرسائل لمطابقة تحويلات إنستا باي أو فودافون كاش مع الطلب الصحيح.",
+            "دفع تكاليف إعلانات وشحن على طلبات غير مؤكدة، بينما يغادر عملاء مهتمون قبل إتمام الشراء بدون متابعة.",
         },
         {
-          title: "طلبات منسيّة وتأخير في التسليم",
+          title: "أدوات منفصلة وأخطاء في التنفيذ",
           detail:
-            "ضياع ملاحظات التخصيص المهمة، وعدم وضوح أي طلب قيد التنفيذ وأيها جاهز للشحن.",
+            "نسخ الطلبات يدوياً بين المحادثات والإكسل وشركات الشحن — مما يسبب ضياع ملاحظات العملاء أو بيع مخزون نفد.",
         },
         {
-          title: "قرارات مبنية على التخمين",
+          title: "قرارات تسويقية بدون أرقام واضحة",
           detail:
-            "غياب رؤية واضحة لأكثر المنتجات ربحاً، أو أسباب توقف العملاء قبل إتمام الطلب، أو عائد الإعلانات.",
+            "صرف ميزانيات إعلانية دون تتبع دقيق للتحويلات أو رؤية واضحة لأكثر المنتجات ربحية.",
         },
       ],
       afterItems: [
         {
           title: "طلب ذاتي وتسعير فوري ٢٤/٧",
           detail:
-            "يختار العميل تفاصيل طلبه ويحصل على سعر دقيق ومعتمد تلقائياً في أي وقت دون انتظار رد.",
+            "يختار العميل تفاصيل طلبه ويحصل على سعر دقيق ومعتمد ويتمم الطلب في أي وقت دون انتظار رد.",
         },
         {
-          title: "تأكيد دفع منظم وسريع",
+          title: "تأكيد تلقائي للطلبات واستعادة السلات",
           detail:
-            "تصل إيصالات إنستا باي وفودافون كاش أو الدفع الإلكتروني مرتبطة مباشرة بالطلب لتأكيدها بضغطة زر.",
+            "مسارات ذكية لتأكيد الطلبات ومتابعة السلات المتروكة تقلل المرتجعات وتحوّل زيارات الإعلانات لمبيعات فعلية.",
         },
         {
-          title: "لوحة تشغيل واحدة واضحة",
+          title: "مركز تشغيل واحد مترابط",
           detail:
-            "يتحرك كل طلب بسلاسة من التأكيد إلى التنفيذ ثم فحص الجودة والشحن دون ضياع أي تفصيلة.",
+            "الطلبات، المخزون، الربط مع الشحن، وفحص الجودة تعمل بتناغم كامل في لوحة واحدة بدون ضياع تفاصيل.",
         },
         {
-          title: "أرقام دقيقة وتتبّع للنمو",
+          title: "رؤية دقيقة للهوامش وعائد الإعلانات",
           detail:
-            "تقارير مبيعات ومؤشرات أداء وربط كامل بأدوات التحليل والإعلانات لتنمّي مشروعك بثقة.",
+            "تتبع دقيق للتحويلات وتقارير أداء واضحة تجعل كل قرار توسّع مبنياً على أرقام حقيقية.",
         },
       ],
     },
     services: {
       eyebrow: "كيف أساعد مشروعك على النمو",
-      heading: "أربع مسارات عملية لرفع مبيعاتك وتنظيم تشغيلك",
+      heading: "أربع مسارات تجارية لرفع المبيعات وتنظيم التشغيل",
       subheading:
-        "نبدأ دائماً بفهم أكبر عقبة تواجه عملك اليوم، ثم نبني الحل الأذكى والأسرع أثراً على أرباحك ووقتك.",
+        "نبدأ دائماً بتشخيص أكبر نقطة تستنزف أرباحك أو وقتك اليوم، ثم نبني الحل الأعلى عائداً بأقل تعقيد ممكن.",
       bestForLabel: "مثالي لـ",
       pillars: [
         {
           id: "ecommerce",
           eyebrow: "٠١ · محرك المبيعات",
-          title: "المتاجر الإلكترونية والطلبات المخصصة",
+          title: "المتاجر المخصصة ورفع معدل التحويل",
           summary:
-            "انتقل من البيع العشوائي عبر الرسائل إلى متجر احترافي مصمم ليناسب طبيعة منتجاتك وتسعيرك وطريقة توصيلك.",
+            "إطلاق متجر مصمم لطبيعة منتجاتك أو معالجة نقاط التسرب في صفحة الدفع لتحويل زيارات إعلاناتك إلى طلبات مكتملة ومربحة.",
           outcomes: [
-            "صفحات طلب مخصصة وحساب تلقائي ودقيق للأسعار والخيارات",
-            "دعم كامل لوسائل الدفع المحلية: إنستا باي، فودافون كاش، باي موب، والدفع عند الاستلام",
-            "تجربة شراء سريعة ومهيأة للهاتف لتحويل متابعي السوشيال ميديا إلى مشترين",
+            "صفحات طلب وتخصيص ذكية وتسعير تلقائي وتجربة شراء سريعة على الهاتف",
+            "مسار دفع واسترجاع موثوق ومعتمد يحمي المبيعات ويمنع أخطاء التسعير",
+            "بنية متجر متكاملة تناسب طريقة شراء وتوصيل عملائك فعلياً",
           ],
-          bestFor: "العلامات التجارية، منتجات الهاند ميد والتخصيص، ومحلات التجزئة",
-          ctaLabel: "ناقش فكرة متجرك",
+          bestFor: "العلامات التجارية، منتجات الهاند ميد والتخصيص، والمتاجر الأونلاين النامية",
+          ctaLabel: "طوّر متجرك ومعدل التحويل",
         },
         {
           id: "operations",
-          eyebrow: "٠٢ · الوقت والسيطرة",
-          title: "لوحات التحكم وأنظمة إدارة التشغيل",
+          eyebrow: "٠٢ · التشغيل والأتمتة",
+          title: "لوحات التشغيل وأتمتة مسار الطلبات",
           summary:
-            "استبدل ملفات الإكسل المعرضة للأخطاء بلوحة إدارة خاصة تناسب سير عمل فريقك اليومي وتوفر ساعات كل أسبوع.",
+            "اربط متجرك بشركات الشحن والمخزون وتأكيدات واتساب في نظام واحد منظم يقلل المرتجعات ويوفر ساعات كل أسبوع.",
           outcomes: [
-            "إدارة الطلبات، مراجعة التحويلات، تنبيهات المخزون وصلاحيات الموظفين",
-            "اعتماد عينات التصميم مع العميل، فحص الجودة، وطباعة أوامر التشغيل",
-            "تقارير مبيعات ومؤشرات أداء واضحة تساعدك على اتخاذ القرار",
+            "أتمتة تأكيد طلبات الدفع عند الاستلام (COD)، تحديثات الحالة، واستعادة السلات المتروكة",
+            "ربط المتجر بشركات الشحن (مثل Bosta و Aramex) وملفات المتابعة أو الـ CRM",
+            "لوحات إدارة خاصة لطابور الإنتاج، صلاحيات الفريق، فحص الجودة، ومؤشرات الأداء",
           ],
-          bestFor: "المشاريع النامية التي تضيع ساعات أسبوعياً في المتابعة اليدوية",
-          ctaLabel: "نظّم إدارة مشروعك",
+          bestFor: "المشاريع التي تخسر هامش ربحها في المتابعة اليدوية أو المرتجعات وأخطاء التجهيز",
+          ctaLabel: "أتمت ونظّم تشغيل مشروعك",
         },
         {
           id: "websites",
-          eyebrow: "٠٣ · الثقة والعملاء الجدد",
-          title: "المواقع الاحترافية وصفحات الهبوط البيعية",
+          eyebrow: "٠٣ · إنقاذ المتاجر والواجهات البيعية",
+          title: "إنقاذ الأنظمة المتعثرة والمواقع عالية التحويل",
           summary:
-            "امنح نشاطك التجاري واجهة رقمية تعكس احترافيتك، وتكسب ثقة العميل من النظرة الأولى، وتحول الزوار إلى حجوزات وطلبات.",
+            "إصلاح وتأمين المتاجر البطيئة أو غير المكتملة والنماذج المبنية بالذكاء الاصطناعي — أو بناء موقع احترافي يجلب عملاء جادين.",
           outcomes: [
-            "صياغة تجارية واضحة بالعربية (RTL متقن) أو الإنجليزية أو كليهما",
-            "تصميم سريع وأنيق على الهاتف يعكس قيمة علامتك التجارية",
-            "مسارات تواصل ذكية عبر واتساب أو الحجز لتأهيل العملاء الجادين",
+            "فحص وإصلاح وتجهيز المتاجر والأنظمة المتعثرة لتعمل بثبات تحت ضغط الإعلانات",
+            "تحسين السرعة وتجربة الهاتف لمنع خروج الزوار قبل الشراء أو التواصل",
+            "بناء مواقع وصفحات هبوط مقنعة تحوّل الزوار إلى حجوزات وطلبات مباشرة",
           ],
-          bestFor: "مقدمي الخدمات، العيادات، الشركات، والعلامات المحلية",
-          ctaLabel: "طوّر موقعك الآن",
+          bestFor: "أصحاب المتاجر البطيئة أو غير المكتملة، وكالات التسويق، والشركات الخدمية",
+          ctaLabel: "أصلح أو طوّر موقعك",
         },
         {
           id: "growth",
-          eyebrow: "٠٤ · التوسع والكفاءة",
-          title: "النمو الرقمي والأتمتة وتحليلات الأداء",
+          eyebrow: "٠٤ · النمو التجاري والتحليلات",
+          title: "مراجعات النمو، التتبع، والشراكة الشهرية",
           summary:
-            "مراجعة شاملة لمواضع هدر الوقت والمبيعات، وأتمتة المهام المتكررة باستخدام الذكاء الاصطناعي، وضبط التتبع والظهور في البحث.",
+            "دمج مبادئ إدارة الأعمال مع التحليلات التقنية لاكتشاف مواضع تسرب المبيعات وتحسين الأداء بشكل مستمر كل شهر.",
           outcomes: [
-            "تحليل شامل لمسار عملك الحالي وخارطة طريق عملية للتحول الرقمي",
-            "تحسين الظهور في محركات البحث (SEO) وربط بيكسل ميتا وتحليلات جوجل",
-            "أتمتة ذكية مدعومة بالذكاء الاصطناعي تضاعف إنتاجية فريقك بأقل تكلفة",
+            "مراجعة عملية للمتجر ومسار العمل تحدد أهم ٥ إصلاحات ذات أعلى عائد فوري",
+            "ضبط دقيق لبيكسل ميتا وتحليلات جوجل وأساسيات الظهور في البحث (SEO)",
+            "دعم شهري مستمر لمراقبة الأداء وتنفيذ تحسينات الأتمتة ورفع التحويل",
           ],
-          bestFor: "أصحاب الأعمال المستعدين لمضاعفة الإعلانات والتخلص من الاختناقات",
-          ctaLabel: "ابدأ مراجعة النمو",
+          bestFor: "أصحاب المتاجر ووكالات التسويق التي تدير حملات إعلانية وتحتاج شريكاً تقنياً يعتمد عليه",
+          ctaLabel: "اطلب مراجعة نمو لمشروعك",
         },
       ],
     },
@@ -797,68 +798,68 @@ export const dictionaries: Record<Locale, Dictionary> = {
       eyebrow: "أنظمة حقيقية تم بناؤها",
       heading: "أعمال واقعية تثبت القدرة على التنفيذ",
       subheading:
-        "بدون أرقام وهمية أو آراء عملاء مختلقة — استكشف أنظمة تجارية متكاملة مصممة لتشغيل مشاريع حقيقية من الألف إلى الياء.",
+        "بدون أرقام وهمية أو آراء عملاء مختلقة — استكشف أنظمة إنتاجية حقيقية مبنية لتشغيل مشاريع تجارية فعلية.",
       liveDemoLabel: "تصفح المتجر المباشر",
       sourceCodeLabel: "استعراض الكود على GitHub",
       underTheHoodLabel: "التفاصيل التقنية (للمراجعين التقنيين)",
       giftopia: {
-        badge: "نموذج رئيسي · متجر طلبات مخصصة وتشغيل ورشة متكامل",
+        badge: "نظام لعميل حقيقي · متجر طلبات مخصصة وتشغيل ورشة متكامل",
         title: "Giftopia — منصة الهدايا المخصصة وإدارة الورشة",
         subtitle:
-          "نظام متكامل لبراند هدايا ريزن مصنوعة حسب الطلب، يجمع بين استوديو تصميم تفاعلي للعميل ولوحة تشغيل شاملة لفريق الورشة.",
+          "نظام حقيقي تم بناؤه لبراند هدايا ريزن مصنوعة حسب الطلب، يجمع بين استوديو تصميم ذاتي للعميل ولوحة إدارة تشغيل شاملة للورشة.",
         challengeLabel: "التحدي التجاري",
         challenge:
-          "مشاريع الهدايا والمنتجات المخصصة تغرق عادةً في رسائل واتساب: شرح الخيارات يدوياً، التحقق من توافق الخامات، التسعير اليدوي، مراجعة إيصالات إنستا باي، اعتماد البروفات، ومتابعة الورشة في دفاتر ورقية.",
+          "مشاريع المنتجات المخصصة تفقد ساعات يومياً في التسعير اليدوي، وطلبات غير متوافقة، ومراجعة التحويلات وسط المحادثات، وتعديلات البروفات، ومتابعة الورشة ورقياً مما يرفع الأخطاء والمرتجعات.",
         outcomeLabel: "الحل الذي تم بناؤه",
         outcome:
-          "متجر ولوحة تشغيل موحّدة: يصمم العميل قطعته ويحصل على سعر معتمد فوراً، يرفع إيصال التحويل أو يدفع أونلاين، يعتمد بروفة الاسم قبل التصنيع، ويتابع حالة الطلب — بينما يدير الفريق الورشة كلها من مكان واحد.",
+          "منصة تجارة وتشغيل موحّدة: يصمم العميل قطعته ويحصل على سعر معتمد فوراً، ويتمم الدفع بمرونة، ويعتمد بروفة التخصيص قبل التصنيع، ويتابع الطلب — بينما يدير الفريق الإنتاج وفحص الجودة وتقارير الأداء من لوحة واحدة.",
         customerTab: "رحلة العميل في المتجر",
         staffTab: "لوحة تشغيل الورشة للفريق",
         customerFlow: [
           {
             title: "استوديو تصميم تفاعلي من ٦ خطوات",
             detail:
-              "يختار العميل القطعة والقالب والألوان والإضافات والنص المخصص، مع قواعد توافق ذكية تمنع أي اختيار غير متاح قبل الدفع.",
+              "يختار العميل القطعة والقالب والألوان والإضافات والنص المخصص، مع قواعد توافق مدمجة تمنع أي اختيار غير متاح قبل الدفع.",
           },
           {
-            title: "تسعير تلقائي فوري ومضمون",
+            title: "تسعير تلقائي فوري ومعتمد",
             detail:
-              "يُحسب السعر بالجنيه المصري بدقة على الخادم مع عروض أسعار محددة المدة وإمكانية حفظ المسودة والعودة لها لاحقاً.",
+              "يُحسب السعر بدقة على الخادم مع عروض أسعار محددة المدة وحفظ تلقائي للمسودة — مما يلغي أخطاء التسعير اليدوي.",
           },
           {
-            title: "دفع محلي وإلكتروني مرن",
+            title: "إتمام شراء سلس وتوثيق دفع منظم",
             detail:
-              "مصمم خصيصاً للمشتري المصري: رفع إيصال ورقم مرجعي لتحويلات إنستا باي وفودافون كاش إلى جانب بوابة Paymob الإلكترونية.",
+              "يدعم دورة الشراء كاملة من بوابة الدفع الإلكتروني حتى التحويلات اليدوية الموثقة بالإيصال المرتبط مباشرة بسجل الطلب.",
           },
           {
-            title: "اعتماد البروفة قبل التنفيذ ومتابعة الطلب",
+            title: "اعتماد البروفة قبل التصنيع ومتابعة الطلب",
             detail:
-              "يراجع العميل بروفة التخصيص ويعتمدها أو يطلب تعديلها قبل بدء التصنيع، مع نظام منظم لطلبات الاسترجاع الموثقة بالصور.",
+              "يعتمد العميل بروفة التخصيص أو يطلب تعديلها قبل بدء العمل الفعلي، مما يقلل إعادة التصنيع والنزاعات.",
           },
         ],
         staffFlow: [
           {
-            title: "مراجعة وتأكيد التحويلات بضغطة زر",
+            title: "مراجعة واعتماد المدفوعات بضغطة زر",
             detail:
-              "يراجع الفريق إيصالات إنستا باي وفودافون كاش والأرقام المرجعية داخل لوحة المدفوعات قبل تحويل الطلب إلى الورشة.",
+              "يتحقق الفريق من الإيصالات وحالة الدفع بسرعة قبل تمرير الطلب تلقائياً إلى طابور تشغيل الورشة.",
           },
           {
-            title: "طابور الإنتاج وأوراق التشغيل للطباعة",
+            title: "طابور الإنتاج، الطاقة الاستيعابية، وفحص الجودة",
             detail:
-              "جدولة الطلبات، إدارة أيام الإغلاق في التقويم، قوائم فحص واضحة، ورفع صور فحص الجودة (QC) قبل الشحن.",
+              "إدارة أيام الإغلاق، وطباعة أوراق التشغيل، وقوائم فحص واضحة، وتوثيق صور الجودة (QC) قبل الشحن.",
           },
           {
-            title: "إدارة تعديلات البروفات والاسترجاع",
+            title: "إدارة تعديلات البروفات وطلبات الاسترجاع",
             detail:
-              "رفع بروفات معدّلة للعميل ومراجعة طلبات الاسترجاع بالصور المرفقة ضمن مسار عمل واحد منظم.",
+              "رفع بروفات معدّلة ومراجعة طلبات الاسترجاع الموثقة بالصور ضمن مسار عمل واحد قابل للتتبع.",
           },
           {
             title: "تحكم لحظي بالخامات وتقارير الأداء",
             detail:
-              "تفعيل أو إيقاف توفر الخامات والمنتجات فوراً، مع تقارير مؤشرات أداء ومراحل البيع مخصصة للإدارة.",
+              "تحديث توفر الخامات فوراً ومتابعة تقارير مؤشرات الأداء ومراحل البيع المخصصة للإدارة لحماية الهوامش.",
           },
         ],
-        galleryCaption: "صور حقيقية من كتالوج متجر Giftopia",
+        galleryCaption: "صور حقيقية من كتالوج متجر Giftopia المباشر",
         galleryAlts: [
           "سلسلة ريزن مصنوعة يدوياً من متجر Giftopia",
           "صينية ريزن لؤلؤية مخصصة من Giftopia",
@@ -866,12 +867,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
           "ميدالية مفاتيح بالأسود والذهبي مخصصة من Giftopia",
         ],
         techSummary:
-          "مبني بمعمارية إنتاجية متكاملة: واجهة متجر ولوحة تحكم بـ Next.js 16 (React 19 و TypeScript و Tailwind CSS v4) متصلة بواجهة برمجية Laravel 11 وقاعدة بيانات MySQL 8 وصلاحيات Sanctum وعمليات خلفية، مع اختبارات آلية (PHPUnit و Vitest) وحزمة تشغيل إنتاجية عبر Docker Compose و Caddy HTTPS.",
+          "معمارية إنتاجية متكاملة: واجهة متجر ولوحة تحكم بـ Next.js 16 (React 19 و TypeScript و Tailwind CSS v4) متصلة بواجهة برمجية Laravel 11 وقاعدة بيانات MySQL 8 وصلاحيات Sanctum وتأكيدات webhooks موقّعة، مع اختبارات آلية (PHPUnit و Vitest) وحزمة تشغيل Docker Compose و Caddy HTTPS.",
         techTags: [
-          "Next.js 16",
-          "Laravel 11",
+          "نظام لعميل حقيقي",
+          "Next.js 16 + Laravel 11",
           "MySQL 8",
-          "InstaPay & Paymob",
+          "Webhooks موقّعة",
           "Docker + Caddy TLS",
           "اختبارات آلية",
         ],
@@ -880,13 +881,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
         badge: "نموذج أعمال · منصة تجارة إلكترونية متعددة الصلاحيات",
         title: "منصة التجارة الإلكترونية متعددة الأدوار",
         subtitle:
-          "نظام بيع إلكتروني منظم يفصل بوضوح بين تجربة المشتري، وإدارة منتجات البائعين، وإشراف الإدارة المركزية مع حماية دقيقة للمخزون.",
+          "نظام بيع إلكتروني منظم يفصل بوضوح بين تجربة المشتري، وإدارة مخزون البائعين، وإشراف الإدارة المركزية مع حماية دقيقة للمخزون والصلاحيات.",
         challengeLabel: "التحدي التجاري",
         challenge:
-          "عندما يكبر المتجر وينضم إليه أكثر من بائع أو موظف، يؤدي استخدام حساب إدارة واحد إلى أخطاء في التعديل، وبيع منتجات نفدت من المخزون، وتشابك في متابعة الطلبات.",
+          "عندما يكبر المتجر وينضم إليه أكثر من بائع أو موظف، يؤدي استخدام حساب إدارة واحد إلى تعديلات خاطئة، وبيع منتجات نفدت من المخزون، وفوضى في متابعة الطلبات.",
         outcomeLabel: "الحل الذي تم بناؤه",
         outcome:
-          "محرك تجارة بثلاث صلاحيات واضحة: سلة شراء تتحقق من المخزون تلقائياً، وبوابة مستقلة لكل بائع لمنتجاته، وسيطرة مركزية كاملة للإدارة — جاهز للعمل على الويب وتطبيقات الهاتف.",
+          "محرك تجارة بثلاث صلاحيات معزولة: سلة شراء تتحقق من المخزون تلقائياً، وبوابة مستقلة لكل بائع لمنتجاته، وسيطرة مركزية كاملة للإدارة — جاهز للعمل على الويب وتطبيقات الهاتف.",
         rolesHeading: "كيف يعمل كل دور داخل المشروع بسلاسة",
         roles: [
           {
@@ -933,44 +934,44 @@ export const dictionaries: Record<Locale, Dictionary> = {
       eyebrow: "شراكة واضحة من اليوم الأول",
       heading: "خطوات عمل هادئة ومرتّبة تناسب وقتك كصاحب عمل",
       subheading:
-        "لن تضطر لإدارة مبرمجين أو التخمين فيما يحدث — نتحرك بخطوات واضحة ومعاينات أسبوعية ملموسة.",
+        "لن تضطر لإدارة مبرمجين أو التخمين فيما يحدث — نبدأ بتشخيص مجاني واضح ونتحرك بخطوات محددة.",
       steps: [
         {
           number: "٠١",
-          title: "مراجعة مجانية لمدة ١٥ دقيقة",
+          title: "مراجعة مجانية عالية القيمة",
           description:
-            "نستعرض كيف تصل لعملائك وتستقبل طلباتك حالياً، ونحدد الخطوة الرقمية الأعلى عائداً على مشروعك.",
+            "شاركني رابط متجرك أو طريقة عملك، وسأحدد لك أهم نقطة تسرب تكلّفك مبيعات أو وقتاً — قبل أن تدفع أي مبلغ.",
         },
         {
           number: "٠٢",
-          title: "خطة واضحة ونطاق محدد",
+          title: "خطة واضحة من صفحة واحدة",
           description:
-            "تحصل على خطة بلغة بسيطة توضح المزايا والمدة والتكلفة المتفق عليها قبل بدء أي تنفيذ.",
+            "تحصل على نطاق عمل محدد بلغة بسيطة يوضح المخرجات والمدة والتكلفة الثابتة قبل بدء التنفيذ.",
         },
         {
           number: "٠٣",
-          title: "تنفيذ سريع بمعاينات أسبوعية",
+          title: "تنفيذ سريع بنطاق ثابت",
           description:
-            "بمزيج من الهندسة المتقنة وأدوات الذكاء الاصطناعي الحديثة، تشاهد نسخة حيّة كل أسبوع وتبدي ملاحظاتك مبكراً.",
+            "سواء كان إصلاحاً سريعاً خلال ٢–٤ أيام أو بناء نظام متكامل خلال ١–٣ أسابيع، تتابع نسخاً حيّة أولاً بأول.",
         },
         {
           number: "٠٤",
-          title: "إطلاق، تدريب، ودعم للنمو",
+          title: "إطلاق، تسليم، ودعم للنمو",
           description:
-            "نطلق النظام بسلاسة وندرّبك أنت وفريقك على استخدام لوحة التحكم بثقة، مع إمكانية التطوير المستمر مع نمو مبيعاتك.",
+            "نطلق النظام بثبات مع تدريب واضح لفريقك، ونبقى متاحين لأي تحسينات مستمرة في التحويل والأتمتة.",
         },
       ],
       guaranteesHeading: "التزامات ثابتة في كل مشروع",
       guarantees: [
         {
-          title: "بدون مصطلحات تقنية معقدة",
+          title: "عقلية إدارة أعمال تركز على العائد",
           description:
-            "كل قرار يُشرح لك بوضوح من زاوية تجربة عميلك، والوقت الذي ستوفره، والأثر على المبيعات.",
+            "كل قرار يُقاس بأثره على هامش الربح ومعدل التحويل والوقت الموفَّر — بدون تعقيد غير ضروري.",
         },
         {
-          title: "مصمم لواقع السوق المحلي",
+          title: "بدون مصطلحات تقنية معقدة",
           description:
-            "دعم أصلي للعربية (RTL)، وتجربة هاتف ممتازة، وإنستا باي، وفودافون كاش، وباي موب، وواتساب.",
+            "تواصل واضح يركز على تجربة عميلك، وحماية المبيعات، والنتائج التشغيلية الملموسة.",
         },
         {
           title: "ملكية كاملة ١٠٠٪ لنظامك",
@@ -980,53 +981,54 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           title: "مسؤولية مباشرة ١ إلى ١",
           description:
-            "تتحدث مباشرة مع الشخص الذي يخطط ويبني نظامك — ردود سريعة وجودة ثابتة.",
+            "تتحدث مباشرة مع الشخص الذي يشخّص ويبني نظامك — ردود سريعة وجودة ثابتة.",
         },
       ],
     },
     about: {
       eyebrow: "مع من ستعمل",
-      heading: "لا أسلّمك كوداً فحسب — بل أبني لك نظاماً يساعد مشروعك على النمو.",
+      heading: "فكر إدارة الأعمال مجتمعاً مع التنفيذ الهندسي المتقن.",
       paragraphs: [
-        "أنا أحمد حمدي، شريك مستقل للنمو الرقمي وبناء أنظمة التجارة الإلكترونية في مصر. خلفيتي في هندسة البرمجيات تضمن أن النظام الذي ستحصل عليه متين ومستقر، وليس قالباً هشّاً يتعطل بمجرد زيادة طلباتك.",
-        "لكنني أعرف أنك كصاحب عمل لا تهتم بالتفاصيل التقنية لذاتها؛ ما يهمك هو تحويل المزيد من الزوار إلى عملاء، ومنع أخطاء الطلبات، وتأكيد التحويلات بسهولة، واستعادة ساعات من يومك.",
-        "بدمج الخبرة الهندسية مع التنفيذ الاحترافي المدعوم بالذكاء الاصطناعي، أساعد المشاريع الصغيرة والمتنامية على إطلاق متاجر ولوحات تشغيل وحلول نمو متكاملة بسرعة وكفاءة أعلى بكثير من التعامل مع وكالات تقليدية مكلفة.",
+        "أنا أحمد حمدي — خريج كلية التجارة (قسم إدارة الأعمال) وشريك مستقل لبناء أنظمة التجارة الإلكترونية والأتمتة في مصر. أغلب المبرمجين لا ينتبهون للهوامش وتكلفة مرتجعات الدفع عند الاستلام والتدفق النقدي، وأغلب مستشاري الأعمال لا يستطيعون بناء أنظمة برمجية قوية.",
+        "أجمع بين الجانبين؛ لذلك قبل كتابة أي سطر كود، أنظر إلى الموضع الحقيقي الذي يخسر فيه مشروعك مبيعات أو يستهلك ساعات فريقك — سواء كان صفحة دفع معقدة، أو طلبات غير مؤكدة، أو ربط شحن مفقود، أو تسعير يدوي.",
+        "وبدمج المعمارية الهندسية السليمة مع التنفيذ السريع المدعوم بالذكاء الاصطناعي، أساعد المتاجر ووكالات التسويق على حل الاختناقات خلال أيام وإطلاق أنظمة كاملة في أسابيع — بدون تكلفة أو بطء الوكالات التقليدية.",
       ],
-      principlesTitle: "لماذا يفضّل أصحاب الأعمال شريكاً واحداً يركز على النمو؟",
+      principlesTitle: "لماذا يفضّل أصحاب الأعمال شريكاً تقنياً بعقلية تجارية؟",
       principles: [
-        "التخطيط، التصميم، بناء المتجر، الدفع المحلي، ولوحة التشغيل في مكان واحد",
-        "سرعة تنفيذ عالية تجمع بين الانضباط الهندسي وأحدث أدوات الذكاء الاصطناعي",
-        "نصيحة أمينة دائماً — إذا كان هناك حل أبسط وأوفر لمشروعك سأخبرك به",
+        "فهم حقيقي لاقتصاديات الوحدة، ومراحل البيع، وتشغيل المشاريع الصغيرة والمتوسطة",
+        "تركيز على حل المشكلة لا التقيّد بأداة واحدة — أبني ما يناسب مشروعك فعلاً",
+        "نصيحة أمينة دائماً — إذا كان إصلاح ٣ أيام يحل مشكلتك، لن أبيعك إعادة بناء لـ ٣ أشهر",
       ],
     },
     contact: {
       eyebrow: "ابدأ بوضوح",
       heading: "اطلب مراجعة مجانية لعملك",
       subheading:
-        "أخبرني باختصار عن مشروعك وأهم تحدٍّ تواجهه الآن. ستجهّز هذه الأداة رسالة مرتّبة يمكنك إرسالها لي مباشرة — بدون أي التزام أو ضغط بيعي.",
+        "أخبرني باختصار عن متجرك أو أكبر عقبة تواجهك الآن، وسأشاركك تشخيصاً عملياً لأهم خطوة ذات أعلى عائد — بدون أي التزام أو ضغط بيعي.",
       formTitle: "نموذج استشارة سريعة",
       formSubtitle:
-        "يستغرق ٣٠ ثانية فقط — ويجهز لك رسالة منظمة للإرسال عبر واتساب أو البريد الإلكتروني.",
+        "يستغرق ٣٠ ثانية فقط — ويجهز لك ملخصاً منظماً للإرسال المباشر.",
       businessTypeLabel: "١. ما طبيعة نشاطك التجاري؟",
       businessTypes: [
         "براند أونلاين / متجر إلكتروني",
-        "نشاط خدمي / عيادة / استشارات",
-        "محل تجاري / مطعم / تجزئة",
+        "وكالة تسويق / Media Buying",
+        "نشاط خدمي / عيادة / محل تجاري",
         "شركة نامية / نشاط آخر",
       ],
       goalLabel: "٢. ما هي أولويتك الأولى حالياً؟",
       goals: {
-        ecommerce: "إطلاق أو تطوير متجر إلكتروني يدعم الدفع المحلي",
-        operations: "استبدال متابعة واتساب والإكسل بلوحة تشغيل منظمة",
-        websites: "بناء موقع احترافي أو صفحة هبوط تزيد المبيعات",
-        growth: "مراجعة مسار العمل والظهور في البحث وتحليلات النمو",
+        ecommerce: "إطلاق متجر مخصص أو سد تسرب المبيعات في صفحة الدفع",
+        operations: "تقليل مرتجعات COD، أتمتة واتساب والشحن، وتنظيم التشغيل",
+        websites: "إنقاذ متجر بطيء/غير مكتمل أو بناء موقع عالي التحويل",
+        growth: "مراجعة مسار البيع وضبط التتبع والبيكسل وتحسين الأداء",
       },
       nameLabel: "اسمك",
       namePlaceholder: "مثال: كريم محمود",
       businessNameLabel: "اسم المشروع أو البراند",
       businessNamePlaceholder: "مثال: استوديو القاهرة للهدايا",
-      notesLabel: "ملاحظات سريعة أو رابط حساب إنستجرام / موقعك الحالي (اختياري)",
-      notesPlaceholder: "أخبرني باختصار كيف تستقبل الطلبات أو العملاء حالياً...",
+      notesLabel: "رابط المتجر أو حساب إنستجرام أو ملاحظة سريعة (اختياري)",
+      notesPlaceholder:
+        "شاركني رابط متجرك أو ما الذي يبطّئ الطلبات والتشغيل حالياً...",
       previewLabel: "معاينة رسالتك الجاهزة للإرسال",
       sendWhatsapp: "أرسل عبر واتساب",
       sendEmail: "أرسل عبر البريد الإلكتروني",
@@ -1036,7 +1038,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "ملاحظة: يتفعّل زر الإرسال المباشر عبر واتساب تلقائياً بمجرد إضافة رقمك في ملف src/config/site-config.ts. الإرسال بالبريد ونسخ الرسالة يعملان فوراً.",
       directTitle: "تفضّل التواصل المباشر؟",
       directSubtitle:
-        "تواصل معي عبر الوسيلة الأسهل لك — بالعربية أو الإنجليزية.",
+        "راسلني أو اتصل عبر الوسيلة الأسهل لك — متاح أيضاً لمراجعات سريعة مكتوبة أو بفيديو قصير.",
       emailCardLabel: "البريد الإلكتروني",
       whatsappCardLabel: "واتساب",
       phoneCardLabel: "مكالمة هاتفية",
@@ -1048,7 +1050,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     footer: {
       tagline:
-        "أساعد المشاريع النامية على تحويل الفوضى اليدوية إلى أنظمة رقمية هادئة وقابلة للتوسع.",
+        "أساعد المشاريع النامية على سد تسرب المبيعات وتحويل الفوضى اليدوية إلى أنظمة هادئة وقابلة للتوسع.",
       rights: "جميع الحقوق محفوظة.",
     },
   },
