@@ -181,9 +181,9 @@ export interface Dictionary {
 export const dictionaries: Record<Locale, Dictionary> = {
   en: {
     meta: {
-      title: "Ahmed Hamdey — Digital Growth & E-Commerce Partner",
+      title: "Ahmed Hamdey — Business Development & Digital Systems Partner",
       description:
-        "I help growing businesses turn manual WhatsApp & spreadsheet chaos into high-converting online stores, streamlined operations dashboards, and measurable digital growth.",
+        "Faculty of Commerce (Business Administration) graduate & digital systems partner helping growing businesses replace manual chaos with online stores, operations dashboards, and measurable commercial growth.",
     },
     a11y: {
       skipToContent: "Skip to main content",
@@ -201,33 +201,33 @@ export const dictionaries: Record<Locale, Dictionary> = {
       cta: "Free Business Audit",
     },
     hero: {
-      eyebrow: "Digital Growth & E-Commerce Partner",
+      eyebrow: "Business Development & Digital Systems Partner",
       headline: "Turn your growing business into a system that ",
       headlineAccent: "sells & runs smoothly.",
       subheadline:
-        "I partner directly with business owners to replace scattered DMs, manual pricing, and messy spreadsheets with tailored online stores, local payment flows, and crystal-clear operations dashboards.",
+        "I partner directly with business owners to solve commercial and operational bottlenecks—replacing scattered DMs, manual pricing, and messy spreadsheets with tailored online stores, local payment flows, and crystal-clear operations dashboards.",
       primaryCta: "Get a Free Business Audit",
       secondaryCta: "See Real Case Studies",
-      cardRoleLabel: "Independent Business Partner",
+      cardRoleLabel: "Business Admin & Digital Systems Partner",
       cardHeading: "Built for real commercial growth — not tech jargon.",
       cardSummary:
-        "One dedicated partner from business audit to launch, combining product craftsmanship, local Egypt & MENA payment fluency, and modern AI-accelerated execution.",
+        "Faculty of Commerce (Business Administration) foundation paired with hands-on software engineering—giving you one dedicated partner from business diagnosis to production launch.",
       highlights: [
+        {
+          label: "Academic & Business Foundation",
+          value: "B.Sc. Commerce — Business Administration",
+        },
         {
           label: "Local Payment Fluency",
           value: "InstaPay · Vodafone Cash · Paymob",
         },
         {
-          label: "Core Focus",
-          value: "Online Stores, Dashboards & Growth",
-        },
-        {
-          label: "Languages",
-          value: "English & Arabic (Full RTL)",
+          label: "Execution Stack",
+          value: "Online Stores, Dashboards & AI Automation",
         },
         {
           label: "Engagement",
-          value: "Direct 1-on-1 Partner — Zero Agency Layers",
+          value: "Direct 1-on-1 Partner — English & Arabic",
         },
       ],
       trustStrip: [
@@ -549,17 +549,17 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     about: {
       eyebrow: "Who You're Working With",
-      heading: "I don't just deliver code — I build systems that help your business grow.",
+      heading: "Business-first thinking — backed by hands-on systems engineering.",
       paragraphs: [
-        "I'm Ahmed Hamdey, an independent digital growth and e-commerce partner based in Egypt. I started in software engineering, which means I build reliable, production-ready systems — not fragile templates that break the moment your orders pick up.",
-        "But business owners don't care about code for its own sake. You care about converting more visitors into buyers, stopping order mistakes, verifying payments effortlessly, and getting hours of your week back.",
-        "By combining strong product architecture with modern AI-assisted execution, I help small and growing businesses launch complete storefronts, dashboards, and growth workflows faster and more affordably than hiring a bloated agency.",
+        "I'm Ahmed Hamdey, a Faculty of Commerce (Business Administration) graduate and independent Business Development & Digital Systems Partner based in Egypt. My big-picture focus is business administration, operations, and commercial growth—and software engineering is one of my core execution stacks.",
+        "That combination matters because business owners don't care about code for its own sake. You care about converting more leads into paying customers, protecting margins, stopping order mistakes, verifying payments effortlessly, and getting hours of your week back.",
+        "Instead of handing you theoretical advice—or fragile templates that break when orders pick up—I diagnose the real commercial bottleneck and build the complete storefront, dashboard, or AI-accelerated workflow that solves it.",
       ],
-      principlesTitle: "Why clients prefer a single growth-focused partner",
+      principlesTitle: "Why clients prefer a Business Admin + Systems partner",
       principles: [
-        "Strategy, UX, store build, payments, and operations under one roof",
+        "Business administration & commercial strategy paired with production-grade software execution",
         "Fast iteration powered by disciplined engineering + modern AI tools",
-        "Honest advice — if a simpler solution saves you money, I'll tell you",
+        "Honest advice — if a simpler operational fix saves you money, I'll tell you",
       ],
     },
     contact: {
@@ -618,9 +618,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
 
   ar: {
     meta: {
-      title: "أحمد حمدي — شريك النمو الرقمي وتطوير أنظمة الأعمال",
+      title: "أحمد حمدي — شريك تطوير الأعمال والأنظمة الرقمية",
       description:
-        "أساعد أصحاب الأعمال والمتاجر على تحويل فوضى رسائل واتساب وملفات الإكسل إلى متاجر إلكترونية احترافية، ولوحات تحكم منظمة، ونمو رقمي حقيقي.",
+        "خريج كلية التجارة (إدارة أعمال) وشريك تطوير أعمال وأنظمة رقمية أساعد المشاريع النامية على تحويل الفوضى اليدوية إلى متاجر احترافية ولوحات تشغيل منظمة ونمو تجاري حقيقي.",
     },
     a11y: {
       skipToContent: "انتقل إلى المحتوى الرئيسي",
@@ -638,33 +638,33 @@ export const dictionaries: Record<Locale, Dictionary> = {
       cta: "مراجعة مجانية لعملك",
     },
     hero: {
-      eyebrow: "شريك النمو الرقمي وتطوير أنظمة الأعمال",
+      eyebrow: "شريك تطوير الأعمال والأنظمة الرقمية",
       headline: "حوّل مشروعك المتنامي إلى نظام رقمي ",
       headlineAccent: "يبيع وينظّم عملك بسلاسة.",
       subheadline:
-        "أعمل معك مباشرة كشريك تقني وتجاري لاستبدال تشتّت رسائل إنستجرام وواتساب وملفات الإكسل بمتجر إلكتروني مخصص، ووسائل دفع محلية، ولوحة تحكم واضحة تمنحك السيطرة الكاملة على مبيعاتك.",
+        "أعمل معك مباشرة كشريك تطوير أعمال وأنظمة رقمية لحل اختناقات المبيعات والتشغيل—واستبدال تشتّت رسائل إنستجرام وواتساب وملفات الإكسل بمتجر مخصص، ووسائل دفع محلية، ولوحة تحكم واضحة تمنحك السيطرة الكاملة.",
       primaryCta: "اطلب مراجعة مجانية لعملك",
       secondaryCta: "استعرض نماذج الأعمال",
-      cardRoleLabel: "شريك مستقل لنمو الأعمال",
+      cardRoleLabel: "شريك إدارة وتطوير الأعمال والأنظمة",
       cardHeading: "حلول مصممة لزيادة مبيعاتك — بدون تعقيد تقني.",
       cardSummary:
-        "شريك واحد معك من تحليل احتياجات مشروعك حتى الإطلاق، يجمع بين بناء الأنظمة المتقنة، وفهم واقع الدفع المحلي في مصر والمنطقة، وسرعة التنفيذ المدعومة بالذكاء الاصطناعي.",
+        "أساس أكاديمي في إدارة الأعمال (كلية التجارة) مدعوم بخبرة عملية قوية في بناء الأنظمة البرمجية—شريك واحد معك من تشخيص احتياجات مشروعك حتى الإطلاق الفعلي.",
       highlights: [
+        {
+          label: "الخلفية الأكاديمية والتجارية",
+          value: "بكالوريوس تجارة — إدارة أعمال",
+        },
         {
           label: "دعم كامل للدفع المحلي",
           value: "إنستا باي · فودافون كاش · باي موب",
         },
         {
-          label: "مجال التركيز",
-          value: "متاجر مخصصة، لوحات تحكم، ونمو رقمي",
+          label: "أدوات التنفيذ التقني",
+          value: "متاجر مخصصة، لوحات تشغيل، وأتمتة AI",
         },
         {
-          label: "اللغات",
-          value: "العربية (RTL كامل) والإنجليزية",
-        },
-        {
-          label: "أسلوب العمل",
-          value: "تواصل مباشر ١ إلى ١ بدون وسطاء",
+          label: "أسلوب الشراكة",
+          value: "تواصل مباشر ١ إلى ١ — العربية والإنجليزية",
         },
       ],
       trustStrip: [
@@ -986,17 +986,17 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     about: {
       eyebrow: "مع من ستعمل",
-      heading: "لا أسلّمك كوداً فحسب — بل أبني لك نظاماً يساعد مشروعك على النمو.",
+      heading: "تفكير إدارة وتطوير الأعمال أولاً — مدعوماً بتنفيذ برمجي متكامل.",
       paragraphs: [
-        "أنا أحمد حمدي، شريك مستقل للنمو الرقمي وبناء أنظمة التجارة الإلكترونية في مصر. خلفيتي في هندسة البرمجيات تضمن أن النظام الذي ستحصل عليه متين ومستقر، وليس قالباً هشّاً يتعطل بمجرد زيادة طلباتك.",
-        "لكنني أعرف أنك كصاحب عمل لا تهتم بالتفاصيل التقنية لذاتها؛ ما يهمك هو تحويل المزيد من الزوار إلى عملاء، ومنع أخطاء الطلبات، وتأكيد التحويلات بسهولة، واستعادة ساعات من يومك.",
-        "بدمج الخبرة الهندسية مع التنفيذ الاحترافي المدعوم بالذكاء الاصطناعي، أساعد المشاريع الصغيرة والمتنامية على إطلاق متاجر ولوحات تشغيل وحلول نمو متكاملة بسرعة وكفاءة أعلى بكثير من التعامل مع وكالات تقليدية مكلفة.",
+        "أنا أحمد حمدي، خريج كلية التجارة (إدارة أعمال) وشريك مستقل لتطوير الأعمال والأنظمة الرقمية في مصر. تركيزي الأساسي هو إدارة الأعمال والتشغيل والنمو التجاري، وتُعد هندسة البرمجيات واحدة من أقوى أدواتي العملية لتنفيذ هذه الرؤية.",
+        "هذا الجمع يفرق معك كصاحب عمل لأنك لا تبحث عن كود لذاته؛ ما يهمك هو تحويل المزيد من الزوار إلى عملاء فعليين، وحماية هامش الربح، ومنع أخطاء الطلبات، وتأكيد التحويلات بسهولة، واستعادة ساعات من يومك.",
+        "بدلاً من نصائح نظرية فقط—أو قوالب هشّة تتعطل مع نمو طلباتك—أشخّص نقطة الاختناق الحقيقية في مشروعك وأبني لك المتجر أو لوحة التشغيل أو مسار الأتمتة المدعوم بالذكاء الاصطناعي الذي يحلّها عملياً.",
       ],
-      principlesTitle: "لماذا يفضّل أصحاب الأعمال شريكاً واحداً يركز على النمو؟",
+      principlesTitle: "لماذا يفضّل أصحاب الأعمال شريكاً يجمع بين إدارة الأعمال والتنفيذ التقني؟",
       principles: [
-        "التخطيط، التصميم، بناء المتجر، الدفع المحلي، ولوحة التشغيل في مكان واحد",
+        "رؤية إدارية وتجارية واضحة مدعومة ببناء أنظمة برمجية قوية ومستقرة",
         "سرعة تنفيذ عالية تجمع بين الانضباط الهندسي وأحدث أدوات الذكاء الاصطناعي",
-        "نصيحة أمينة دائماً — إذا كان هناك حل أبسط وأوفر لمشروعك سأخبرك به",
+        "نصيحة أمينة دائماً — إذا كان هناك حل تشغيلي أبسط وأوفر لمشروعك سأخبرك به",
       ],
     },
     contact: {
