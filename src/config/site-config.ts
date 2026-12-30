@@ -30,7 +30,7 @@ export const siteConfig = {
     /**
      * LinkedIn profile URL.
      */
-    linkedinUrl: "https://www.linkedin.com/in/ahmed-hamdey-21a294248/",
+    linkedinUrl: "https://www.linkedin.com/in/ahmed-hamdey/",
     githubUrl: "https://github.com/ahmedhamdey335",
   },
   projects: {
