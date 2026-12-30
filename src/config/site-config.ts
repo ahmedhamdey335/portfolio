@@ -5,8 +5,8 @@ export const siteConfig = {
   },
   monogram: "AH",
   title: {
-    en: "Digital Growth & E-Commerce Partner",
-    ar: "شريك النمو الرقمي وتطوير أنظمة الأعمال",
+    en: "Business Development & Digital Systems Partner",
+    ar: "شريك تطوير الأعمال والأنظمة الرقمية",
   },
   location: {
     en: "Egypt · Working with MENA & Worldwide Clients",
